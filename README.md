@@ -6,7 +6,7 @@
 
 Upload a dermoscopy image and get a predicted lesion type, a confidence score, and a heatmap of *where the model looked*.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://derma-vision-ai.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://derma-vision-ai-2.streamlit.app/)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/al-shovon/Derma-Vision-AI/blob/main/DermaVision_Colab.ipynb)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EfficientNet--B0-EE4C2C?logo=pytorch&logoColor=white)
@@ -15,7 +15,7 @@ Upload a dermoscopy image and get a predicted lesion type, a confidence score, a
 ![License: MIT](https://img.shields.io/badge/License-MIT-2E8B57)
 ![Status: research prototype](https://img.shields.io/badge/Status-research%20prototype-C77700)
 
-[Live demo](https://derma-vision-ai.streamlit.app/) · [Try it](#try-it) · [How it works](#how-it-works) · [Results](#results) · [Run locally](#run-it-on-your-computer) · [Train your own](#train-your-own-model) · [FAQ](#faq) · [Limitations](#limitations-and-responsible-use)
+[Live demo](https://derma-vision-ai-2.streamlit.app/) · [Try it](#try-it) · [How it works](#how-it-works) · [Results](#results) · [Run locally](#run-it-on-your-computer) · [Train your own](#train-your-own-model) · [FAQ](#faq) · [Limitations](#limitations-and-responsible-use)
 
 </div>
 
