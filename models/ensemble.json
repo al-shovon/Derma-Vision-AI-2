@@ -1,0 +1,36 @@
+{
+  "class_names": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "tta": "flips",
+  "primary": 0,
+  "members": [
+    {
+      "name": "EfficientNet-B0",
+      "path": "ensemble/efficientnet-b0.pt",
+      "arch": "efficientnet_b0",
+      "img_size": 224,
+      "weight": 0.4
+    },
+    {
+      "name": "DenseNet-121",
+      "path": "ensemble/densenet-121.pt",
+      "arch": "densenet121",
+      "img_size": 224,
+      "weight": 0.1
+    },
+    {
+      "name": "EfficientNet-B2",
+      "path": "ensemble/efficientnet-b2.pt",
+      "arch": "efficientnet_b2",
+      "img_size": 260,
+      "weight": 0.5
+    }
+  ]
+}
